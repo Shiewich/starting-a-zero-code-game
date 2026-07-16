@@ -6,6 +6,8 @@
 
 适用于想用 GPT、Codex 和任意游戏引擎（或网页技术）制作第一款小 Demo 的人。
 
+![不会代码，也能开始做游戏](assets/01-cover-zero-code-game.png)
+
 ## 它解决什么问题？
 
 很多新手不是没有想法，而是不知道第一句该怎么问：
@@ -78,3 +80,15 @@ Skill 会带你逐步厘清核心动作、体验目标、最小循环、第一�
 > 先做出一个能运行、能试玩的最小循环；再根据真实试玩结果，往前走一小步。
 
 如果你正在经历“游戏想法很多、但从来没有跑起第一个 Demo”，这个 Skill 就是为你准备的。
+
+## 宣传图
+
+这套图可直接用于介绍这个 Skill：
+
+| 图 | 主题 |
+| --- | --- |
+| <img src="assets/01-cover-zero-code-game.png" alt="不会代码，也能开始做游戏" width="180"> | 零代码也能开始做游戏 |
+| <img src="assets/02-game-start-card.png" alt="把模糊想法变成游戏起步卡" width="180"> | 把模糊点子收束为游戏起步卡 |
+| <img src="assets/03-one-question-at-a-time.png" alt="一次只问一个问题" width="180"> | 新手引导一次只问一个真正影响方案的问题 |
+| <img src="assets/04-smallest-loop.png" alt="第一版，只做最小闭环" width="180"> | 第一版只做可运行、可试玩的最小闭环 |
+| <img src="assets/05-first-demo-in-30-minutes.png" alt="30 分钟，跑起第一个 Demo" width="180"> | 用一个可验证的小任务跑起第一个 Demo |
